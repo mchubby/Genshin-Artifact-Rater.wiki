@@ -25,4 +25,17 @@ You can now post your image and get its results
 {"main_score":100,"main_weight":8.0,"rating":"CHILDE:Good while it lasts","raw_results":[["Pyro DMG%",46.6],["DEF%",10.9],["Elemental Mastery",37],["ATK%",14.0],["CRIT DMG%",7.8]],"reason":"","result":"OK","score":74.0493389668802,"sub_score":49.62518740629685,"sub_weight":8.5}
 ```
 
+## Local deployment (Python 3.8+)
 
+```powershell
+$env:OCR_SPACE_API_KEY = '*********'
+
+python -m venv venv
+
+.\venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt --upgrade
+
+python rate_artifact_rest.py
+
+```
