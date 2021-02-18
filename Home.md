@@ -1,6 +1,6 @@
 ## Deployment on Railway.app
 
-* Clone this Github repository / [development branch](https://github.com/mchubby/Genshin-Artifact-Rater/tree/flask-api-service)
+* Clone this Github repository / [development branch](https://github.com/mchubby/Genshin-Artifact-Rater/tree/flask-api)
 * Go to https://railway.app/dashboard and sign in using the Github Oauth option
 * In the project creation dialog, select your Github repository.
 * Doing so will prompt you to grant access for Railapp to your cloned repository. You will also receive a mail notification from Github as a confirmation.
@@ -8,7 +8,7 @@
 
 To save time, you can deploy from this very repository using the 1-step button generated at https://railway.app/button
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new?template=https%3A%2F%2Fgithub.com%2Fmchubby%2FGenshin-Artifact-Rater%2Ftree%2Fflask-api-service&envs=OCR_SPACE_API_KEY&OCR_SPACE_API_KEYDesc=Free+OCR.space+api+key+given+at+https%3A%2F%2Focr.space%2FOCRAPI)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new?template=https%3A%2F%2Fgithub.com%2Fmchubby%2FGenshin-Artifact-Rater%2Ftree%2Fflask-api&envs=OCR_SPACE_API_KEY&OCR_SPACE_API_KEYDesc=Free+OCR.space+api+key+given+at+https%3A%2F%2Focr.space%2FOCRAPI)
 
 It will not be a fork from the original repository / branch, but instead create a brand new repo.
 
