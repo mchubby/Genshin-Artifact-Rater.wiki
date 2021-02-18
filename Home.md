@@ -15,11 +15,12 @@ It will not be a fork from the original repository / branch, but instead create 
 Normally, if you go back to the project on the [Railway dashboard](https://railway.app/dashboard), it should be deployed fairly quickly.
 
 If all goes well, it will be assigned a generated url like random-words-development.up.railway.app (this can be customized in the project deployment options.)
+If you click on the URL, it will lead you to the root location `/` with only a `OK` message.
 
 
-You can now post your image and get its results
+You can now post your image programmatically and obtain its results
 
-    curl https://random-words-development.up.railway.app/upload --upload-file example.png 
+    curl https://random-words-development.up.railway.app/upload --upload-file example.png
 
 ```json
 {"main_score":100,"main_weight":8.0,"rating":"CHILDE:Good while it lasts","raw_results":[["Pyro DMG%",46.6],["DEF%",10.9],["Elemental Mastery",37],["ATK%",14.0],["CRIT DMG%",7.8]],"reason":"","result":"OK","score":74.0493389668802,"sub_score":49.62518740629685,"sub_weight":8.5}
@@ -37,5 +38,7 @@ python -m venv venv
 pip install -r requirements.txt --upgrade
 
 python rate_artifact_rest.py
+
+    curl 127.0.0.1:5000/upload --upload-file example.png
 
 ```
