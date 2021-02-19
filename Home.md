@@ -42,6 +42,9 @@ try {
   $j = $r | ConvertTo-Json -Depth 30 -Compress
   $j
   $r | Export-Clixml -Depth 30 -Encoding UTF8 -Path pwsh_obj1.xml
+
+  $sp = New-Object -ComObject SAPI.SpVoice
+  $sp.Speak("Score is {0:n1}" -f $r.score)
 } catch { $_.Exception.GetType(); $_; $_.Exception.Response }
 
 ```
