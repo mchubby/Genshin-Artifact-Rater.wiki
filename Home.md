@@ -25,6 +25,27 @@ You can now post your image programmatically and obtain its results
 ```json
 {"main_score":100,"main_weight":8.0,"rating":"CHILDE:Good while it lasts","raw_results":[["Pyro DMG%",46.6],["DEF%",10.9],["Elemental Mastery",37],["ATK%",14.0],["CRIT DMG%",7.8]],"reason":"","result":"OK","score":74.0493389668802,"sub_score":49.62518740629685,"sub_weight":8.5}
 ```
+### Powershell variant
+
+($PSVersionTable 5 or 7 sth)
+
+Replace with your own URL of course
+
+```pwsh
+$filename = '13.png'
+$r = $null
+try {
+  $r = Invoke-RestMethod -Method Put -Infile $filename https://random-words-development.up.railway.app/upload
+  $r
+  $r | Get-Member
+  $r.result -eq "OK"
+  $j = $r | ConvertTo-Json -Depth 30 -Compress
+  $j
+  $r | Export-Clixml -Depth 30 -Encoding UTF8 -Path pwsh_obj1.xml
+} catch { $_.Exception.GetType(); $_; $_.Exception.Response }
+
+```
+
 
 ## Local deployment (Python 3.8+)
 
