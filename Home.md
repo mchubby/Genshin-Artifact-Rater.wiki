@@ -44,6 +44,8 @@ try {
   $r | Export-Clixml -Depth 30 -Encoding UTF8 -Path pwsh_obj1.xml
 
   $sp = New-Object -ComObject SAPI.SpVoice
+  # change accordingly to whatever $sp.GetVoices() returns (language packs)
+  $sp.Voice = $sp.GetVoices() | Where-Object { $_.ID -like '*en-us*'}
   $sp.Speak("Score is {0:n1}" -f $r.score)
 } catch { $_.Exception.GetType(); $_; $_.Exception.Response }
 
