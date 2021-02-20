@@ -51,6 +51,9 @@ try {
 
 ```
 
+## Client-side ShareX capturing script
+
+See https://github.com/mchubby/Genshin-Artifact-Rater-ShareX
 
 ## Local deployment (Python 3.8+)
 
